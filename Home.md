@@ -1,0 +1,2 @@
+Welcome to the NGSTrimmer_training wiki!
+The aim of theis project is to create a Docker container to provide an environment with several common Next Generation Sequencing read trimming tools and to allow learners to use them and see their effect via programs such as FastQD & aligner/mapping tools.
