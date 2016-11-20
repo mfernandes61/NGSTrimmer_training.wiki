@@ -12,8 +12,8 @@ Sickle
 Condetri    
 ERNE-Filter   
 
-Fast-QC    
-BWA   
+Fast-QC http://www.bioinformatics.babraham.ac.uk/projects/fastqc/    
+BWA http://bio-bwa.sourceforge.net/   
 
 
 
