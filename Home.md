@@ -14,7 +14,7 @@ ERNE-Filter
 
 Fast-QC http://www.bioinformatics.babraham.ac.uk/projects/fastqc/    
 BWA http://bio-bwa.sourceforge.net/   
-
+Bowtie ?
 
 
 
